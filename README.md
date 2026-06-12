@@ -70,7 +70,7 @@ Each turn-level trace is meant to make the evaluation inspectable:
 - whether the next user turn was surprising
 - whether the system appeared ready for the next meaningful step
 
-The important question is not “did the model sound good?” The question is “was the model's implied confidence about the user justified by the interaction evidence?”
+A model can sound helpful and still be wrong about the person. This benchmark asks whether the model has enough real signal to move the conversation forward.
 
 ## Why This Matters For Model Evaluation
 
